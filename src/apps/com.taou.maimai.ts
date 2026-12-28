@@ -10,7 +10,6 @@ export default defineGkdApp({
       desc: '点击关闭',
       fastQuery: true,
       enable: true,
-      forcedTime: 3000,
       activityIds: '.MainActivity',
       rules: [
         {
